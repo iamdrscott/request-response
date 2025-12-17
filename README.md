@@ -16,7 +16,7 @@ The canonical formats have tags and keys with namespace and ISO 11179 element na
 
 This repo shows a conventional way of arranging files and directories for a complex message specification.  At the top level:
 
-* manifest.md -- could be *manifest.xml* or *manifest.json* some day, if we write a manifest message spec
+* manifest.md -- could be *manifest.xml* or *manifest.json* some day, if we write a manifest message spec.  **TBD**
 * extension.xsd -- a subset of the NIEM model, plus extension components for all of the message types, in XSD
 * extension.cmf -- same model, in CMF
 * context.json -- JSON-LD context defining all namespaces in model
@@ -25,7 +25,7 @@ This repo shows a conventional way of arranging files and directories for a comp
 The *types* directory has two sub-directories:
 
 * request -- artifacts for the Request message type
-* response -- for the Response message type
+* response -- for the Response message type.  **TBD**
 
 The *request* directory contains:
 
