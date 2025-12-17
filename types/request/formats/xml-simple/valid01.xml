@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns="http://example.com/ReqRes/1.0/simpleXML">
+  <id>R012</id>
+  <item>
+    <name>Wrench</name>
+    <quantity>1</quantity>
+  </item>
+  <item>
+    <name>Screw</name>
+    <quantity units="dozen">5</quantity>
+  </item>
+</request>

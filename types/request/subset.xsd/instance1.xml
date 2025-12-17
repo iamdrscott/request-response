@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msg:Request xmlns:structures="https://docs.oasis-open.org/niemopen/ns/model/structures/6.0/"
+ xmlns:appinfo="https://docs.oasis-open.org/niemopen/ns/model/appinfo/6.0/"
+ xmlns:ct="https://docs.oasis-open.org/niemopen/ns/specification/conformanceTargets/6.0/"
+ xmlns:msg="http://example.com/ReqRes/1.0/"
+ xmlns:nc="https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/"
+ xmlns:niem-xs="https://docs.oasis-open.org/niemopen/ns/model/adapters/niem-xs/6.0/"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://example.com/ReqRes/1.0/ file:/C:/Work/NIEM/req-resp/types/request/subset.xsd/ReqRes.xsd" structures:appliesToParent="true" structures:id="ID000" structures:ref="ID000" structures:uri="http://www.oxygenxml.com/">
+  <msg:RequestID structures:id="ID001" structures:ref="ID000" structures:uri="http://www.oxygenxml.com/">RequestID0</msg:RequestID>
+  <msg:RequestedItem structures:appliesToParent="true" structures:id="ID002" structures:ref="ID002" structures:uri="http://www.oxygenxml.com/">
+    <nc:ItemName structures:id="ID003" structures:ref="ID002" structures:uri="http://www.oxygenxml.com/">ItemName0</nc:ItemName>
+    <nc:ItemQuantity nc:quantityUnitText="quantityUnitText0" structures:id="ID004" structures:ref="ID001" structures:uri="http://www.oxygenxml.com/">0</nc:ItemQuantity>
+  </msg:RequestedItem>
+  <msg:RequestedItem structures:appliesToParent="true" structures:id="ID005" structures:ref="ID005" structures:uri="http://www.oxygenxml.com/">
+    <nc:ItemName structures:id="ID006" structures:ref="ID003" structures:uri="http://www.oxygenxml.com/">ItemName1</nc:ItemName>
+    <nc:ItemQuantity nc:quantityUnitText="quantityUnitText1" structures:id="ID007" structures:ref="ID003" structures:uri="http://www.oxygenxml.com/">0</nc:ItemQuantity>
+  </msg:RequestedItem>
+</msg:Request>
